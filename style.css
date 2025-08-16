@@ -1,0 +1,80 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font: Arial,sans-serif;
+}
+
+body{
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.test{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+i{
+    font-size: 50px;
+    position: absolute;
+    cursor: pointer;
+    top: 65%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+i:hover{
+    scale: 1.2;
+    transition: 0.3s;
+}
+
+h1{
+    text-align: center;
+    margin: 18px 2px;
+    padding: 5px 3px;
+    letter-spacing: 3px;
+    font-weight: 700;
+}
+
+p{
+    text-align: center;
+    letter-spacing: 1px;
+}
+
+#clock {
+    font-size: 30px;
+    text-align: center;
+    margin-top: 20px;
+    font-weight: bold;
+}
+ 
+/* for phones as max 767px*/
+@media (max-width:767px){
+    body{
+        font-size: 10px;
+    }
+    .test{
+        font-size: 11px;
+    }
+    .clock{
+        font-size:10px;
+    }
+    i{
+        font-size: 30px;
+        margin: 10px 2px;
+    }
+    h1{
+        font-size: 25px;
+    }
+    p{
+        font-size: 16px;
+    }
+}
+/* Made By Youssef Nasser */
